@@ -37,19 +37,19 @@ Microservice observability and order persistence lab built with **Java 23**, **S
 ## Verification & Screenshots
 
 - **Create Order (`POST /api/orders`)**
-  ![POST Order](./assets/postman-post-order.png)[cite: 35, 37]
+  ![POST Order](./Lab-11/assets/postman-post-order.png.png)
 
 - **Actuator Discovery (`/actuator`)**
-  ![Actuator Discovery](./assets/postman-post-acculator.png)[cite: 29, 37]
+  ![Actuator Discovery](./Lab-11/assets/postman-post-acculator.png.png)
 
 - **Actuator Health (`/actuator/health`)**
-  ![Actuator Health](./assets/postman-post-health.png)[cite: 30, 37]
+  ![Actuator Health](./Lab-11/assets/postman-post-health.png.png)
 
 - **Actuator Info (`/actuator/info`)**
-  ![Actuator Info](./assets/postman-post-info.png)[cite: 31, 37]
+  ![Actuator Info](./Lab-11/assets/postman-post-info.png.png)
 
 - **Actuator Beans (`/actuator/beans`)**
-  ![Actuator Beans](./assets/postman-post-acculator.beans.png)[cite: 32, 37]
+  ![Actuator Beans](./Lab-11/assets/postman-post-acculator.beans.png.png)
 
 - **Actuator JVM Memory Used (`/actuator/metrics/jvm.memory.used`)**
-  ![Actuator JVM Memory Used](./assets/postman-post-acutator.memoreyused)[cite: 33, 37]
+  ![Actuator JVM Memory Used](./Lab-11/assets/postman-post-acutator.memoreyused.png)
